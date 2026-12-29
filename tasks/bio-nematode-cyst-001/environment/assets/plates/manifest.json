@@ -1,0 +1,124 @@
+{
+  "plates": [
+    {
+      "plate_id": "P01",
+      "image_path": "/workspace/assets/plates/P01.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P02",
+      "image_path": "/workspace/assets/plates/P02.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P03",
+      "image_path": "/workspace/assets/plates/P03.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P04",
+      "image_path": "/workspace/assets/plates/P04.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P05",
+      "image_path": "/workspace/assets/plates/P05.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P06",
+      "image_path": "/workspace/assets/plates/P06.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P07",
+      "image_path": "/workspace/assets/plates/P07.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P08",
+      "image_path": "/workspace/assets/plates/P08.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P09",
+      "image_path": "/workspace/assets/plates/P09.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P10",
+      "image_path": "/workspace/assets/plates/P10.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P11",
+      "image_path": "/workspace/assets/plates/P11.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P12",
+      "image_path": "/workspace/assets/plates/P12.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P13",
+      "image_path": "/workspace/assets/plates/P13.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P14",
+      "image_path": "/workspace/assets/plates/P14.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P15",
+      "image_path": "/workspace/assets/plates/P15.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P16",
+      "image_path": "/workspace/assets/plates/P16.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P17",
+      "image_path": "/workspace/assets/plates/P17.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P18",
+      "image_path": "/workspace/assets/plates/P18.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P19",
+      "image_path": "/workspace/assets/plates/P19.jpg",
+      "width": 2056,
+      "height": 1504
+    },
+    {
+      "plate_id": "P20",
+      "image_path": "/workspace/assets/plates/P20.jpg",
+      "width": 2056,
+      "height": 1504
+    }
+  ]
+}

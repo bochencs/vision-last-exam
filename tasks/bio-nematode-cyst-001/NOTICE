@@ -1,0 +1,8 @@
+Third-Party Data Attribution Notice (`bio-nematode-cyst-001`)
+
+Source Dataset: PheNeSens beet cyst nematode (Heterodera schachtii) soil-extract filter-paper photograph archive.
+DOIs: https://doi.org/10.5281/zenodo.6806398, https://doi.org/10.5281/zenodo.6861775, and https://doi.org/10.5281/zenodo.6870064.
+Citation: Chen, L., Daub, M., Luigs, H.-G., Jansen, M., Strauch, M., and Merhof, D. (2022). High-throughput phenotyping of nematode cysts. Frontiers in Plant Science, 13:965254.
+Repackaged Mirror: Emulated-Inc/sci-nematode-cyst-count-soil (Hugging Face).
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/.
+Modifications: 24 cluttered filter-paper plates (4 labeled references and 20 blind plates, 2056x1504 RGB JPEGs, EXIF stripped) selected with exact cyst instance centroids computed from the original human-outlined instance masks.
