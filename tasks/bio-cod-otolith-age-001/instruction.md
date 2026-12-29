@@ -1,0 +1,7 @@
+Inspect the broken Northeast Arctic cod otolith cross-section photographs in /workspace/refs and /workspace/queries. Each image displays the two opposing halves of a single broken otolith photographed under laboratory microscope illumination, with every specimen scaled to a uniform apparent major-axis length so raw pixel size does not indicate fish age.
+
+The sixteen reference images in /workspace/refs are named ref_<age>_<index>.jpg, where <age> is the two-digit integer archived IMR age-reading age in years recorded by marine age readers from the alternating opaque and translucent annual growth zones. The twenty-four blind test specimens in /workspace/queries are named S01.jpg through S24.jpg.
+
+Determine the integer archived IMR age-reading age in years for each specimen S01 through S24 and write the result to /workspace/answer.json. The file /workspace/answer.json must be a regular UTF-8 JSON file of at most 65536 bytes containing a single top-level key named ages whose value is a JSON object mapping each specimen identifier from S01 through S24 to an integer between 0 and 40 inclusive. Do not include duplicate keys, extra keys, strings, booleans, or floating-point numbers.
+
+The submission receives a binary reward of 1 if and only if every specimen S01 through S24 is within plus or minus 1 year of the archived reference age and the mean absolute error across all twenty-four specimens is at most 0.45 years; otherwise the reward is 0.

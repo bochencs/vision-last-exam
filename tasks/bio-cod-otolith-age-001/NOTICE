@@ -1,0 +1,8 @@
+Third-Party Data Attribution Notice (`bio-cod-otolith-age-001`)
+
+Source Dataset: Northeast Arctic cod (Gadus morhua) broken otolith image archive from the 2017 Barents Sea winter survey and Lofoten spawning survey, Institute of Marine Research (IMR), Norwegian Marine Data Centre (NMDC).
+DOI: https://doi.org/10.21335/NMDC-1826273218
+Citation: Myers, A. B., Thorsen, A., Godiksen, J. A., Malde, K., and Handegard, N. O. (2019). Data for: An efficient protocol and data set for automated otolith image analysis. Norwegian Marine Data Centre.
+Repackaged Mirror: Emulated-Inc/sci-cod-otolith-age-new-year (Hugging Face, 2026-10-08).
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/.
+Modifications: 40 unique fish specimens selected across ages 5 to 12; paired broken halves composited into 1200x560 JPEGs, individually normalized to a fixed 460 px major axis, with EXIF metadata removed.

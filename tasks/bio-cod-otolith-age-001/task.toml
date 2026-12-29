@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-cod-otolith-age-001"
+version = "0.1.0"
+description = "Determine the archived IMR age-reading age in years of twenty-four scale-normalized, dual-half broken Northeast Arctic cod otoliths from annual microscopic growth zones."
+keywords = ["vle", "biology", "marine-science", "otolith", "sclerochronology", "microscopy", "age-reading", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "Emulated-Inc/sci-cod-otolith-age-new-year (derived from IMR NMDC DOI 10.21335/NMDC-1826273218)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 40
+image_resolution = "1200x560"
+reward_rule = "Binary {0, 1}. Every specimen S01..S24 must be within +/- 1 year of the archived IMR age-reading ground truth and MAE across all 24 specimens must be <= 0.45 years; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
