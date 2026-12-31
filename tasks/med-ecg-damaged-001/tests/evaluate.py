@@ -50,6 +50,7 @@ def build_lag_table(n: int) -> list[tuple[float, int, int, int | None, np.ndarra
 
 
 def aligned_lead_energies(pred: np.ndarray, gt: np.ndarray, lag_table: list) -> tuple[float, float, float]:
+    centered_pred = pred - np.mean(pred)
     best_snr = -1e18
     best_ps, best_pe, best_lag = 0.0, 1.0, 0.0
     for lag_f, i_start, i_end, ilag, kernel in lag_table:
@@ -57,7 +58,7 @@ def aligned_lead_energies(pred: np.ndarray, gt: np.ndarray, lag_table: list) -> 
         if ilag is not None:
             p_sl = pred[i_start + ilag:i_end + 1 + ilag]
         else:
-            p_sl = kernel @ pred
+            p_sl = kernel @ centered_pred
         offset = float(np.mean(g_sl - p_sl))
         p_adj = p_sl + offset
         ps = float(np.sum((g_sl - float(np.mean(g_sl))) ** 2))
